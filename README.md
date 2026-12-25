@@ -3,4 +3,3 @@
 - 🌱 I’m currently learning Computer Vision
 - 💞️ I’m looking to collaborate on Embedded Project
 - 📫 How to reach me hoangduong131023@gmail.com
-- 😄 Pronouns: He/Him
